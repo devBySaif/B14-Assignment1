@@ -1,0 +1,64 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+nav {
+    display: flex;
+    padding: 50px;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ffffff;
+}
+
+.logo {
+    background-image: url("./images/logo.png");
+    background-size: cover;
+    height: 50px;
+    width: 160px;
+}
+
+.common-btn {
+    padding: 10px 25px;
+    background-color: #1D4ED8;
+    border-radius: 10px;
+    border: none;
+    color: white;
+}
+
+a {
+    text-decoration: none;
+    color: #575757;
+}
+
+.nav-items {
+    display: flex;
+    gap: 30px;
+    font-family: Inter;
+}
+
+.Hero-section {
+    width: 100%;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("./images/banner.jpg");
+    background-size: cover;
+    height: 700px;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #ffffff;
+    text-align: center;
+    overflow:hidden;
+}
+.Hero-section div {
+    margin-top: 110px;
+    
+}
+.Hero-section div h1{
+    font-size: 4rem;
+}
+.Hero-section div p{
+    font-size: 1.5rem;
+}
+.Hero-section button{
+  margin-top: 350px;
+  padding: 15px 40px;
+}
