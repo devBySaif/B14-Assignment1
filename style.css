@@ -217,3 +217,45 @@ hr{
     height: 1px;
     background-color: #888888;
 }
+footer{
+    width: 100%; 
+    background-color: #0D1B2A;
+    text-align: center;
+   
+}
+
+footer hr{
+    margin-left: 350px;
+    margin-right: 350px;
+   
+}
+footer p{
+    margin-top: 10px;
+    padding: 10px;
+    color: #888888;
+}
+.footer-logo{
+    background-image: url("./images/footer-logo.png");
+    background-size: cover;
+    height: 40px;
+    width: 120px;
+    background-position: center;
+}
+.footer-container{
+   
+    padding: 30px 70px;
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.socail-link{
+    width: 160px;
+    display: flex;
+    justify-content: space-evenly;
+}
+.socail-link a{
+    font-size: 30px;
+    color:#fff;
+}
