@@ -24,6 +24,7 @@ nav {
     border-radius: 10px;
     border: none;
     color: white;
+    cursor: pointer;
 }
 
 a {
@@ -62,3 +63,58 @@ a {
   margin-top: 350px;
   padding: 15px 40px;
 }
+.speaker-section h1{
+    font-size: 56px;
+    padding: 20px;
+  
+}
+
+.speaker-section{
+    text-align: center;
+    padding: 40px;
+    margin-top: 30px;
+    
+    
+    
+}
+
+.speaker-grid{
+   display: grid;
+   grid-template-columns: repeat(2,1fr);
+   gap: 32px;
+   margin-top: 40px;
+
+}
+
+.speaker-info{
+    text-align: left;
+    margin-left: 20px;
+    margin-top: 10px;
+    display: grid;
+    gap: 8px;
+    padding-bottom: 25px;
+}
+.speaker-grid img{
+  width: 100%;
+}
+.speaker-card{
+    border:1px solid #ddd;
+    border-radius:15px;
+    overflow:hidden;
+    background:#fff;
+}
+
+.speaker-info span{
+    color: #1D4ED8;
+    font-weight: bold;
+}
+
+.speaker-name{
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+.speaker-position{
+    color: #575757;
+    font-size: 14px;
+}
+
