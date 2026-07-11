@@ -2,7 +2,7 @@
     margin: 0px;
     padding: 0px;
     font-family: "Inter", sans-serif;
-    
+
 }
 
 nav {
@@ -165,9 +165,11 @@ a {
     padding: 32px;
     transition: all 0.4s ease;
 }
-.payment-card:hover{
-    transform:scale(1.05);
+
+.payment-card:hover {
+    transform: scale(1.05);
 }
+
 .price-header {
     color: #888888;
     margin-bottom: 10px;
@@ -276,25 +278,30 @@ footer p {
     width: 120px;
     background-position: center;
 }
+
 .footer-container {
     padding: 30px 70px;
     display: flex;
     justify-content: space-between;
     align-items: center;
 }
+
 .socail-link {
     width: 160px;
     display: flex;
     justify-content: space-evenly;
-    
+
 }
-.socail-link a{
-     transition: all 0.4s ease;
+
+.socail-link a {
+    transition: all 0.4s ease;
 }
-.socail-link a:hover{
+
+.socail-link a:hover {
     color: orange;
-    
+
 }
+
 .socail-link a {
     font-size: 30px;
     color: #fff;
@@ -306,6 +313,7 @@ footer p {
     color: white;
     padding: 90px 8%;
 }
+
 .container {
     display: flex;
     justify-content: space-between;
@@ -313,42 +321,51 @@ footer p {
     gap: 60px;
     flex-wrap: wrap;
 }
+
 .left {
     flex: 1;
 }
+
 .right {
     flex: 1;
 }
+
 .right img {
     width: 100%;
     border-radius: 18px;
     height: 400px;
 }
+
 .subtitle {
     color: #7C5CFF;
     font-weight: 600;
     letter-spacing: 1px;
     margin-bottom: 10px;
 }
+
 .left h2 {
     font-size: 48px;
     margin-bottom: 20px;
 }
+
 .description {
     color: #cfcfcf;
     margin-bottom: 40px;
     line-height: 1.7;
 }
+
 .features {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 25px;
 }
+
 .feature-card {
     display: flex;
     gap: 18px;
     align-items: flex-start;
 }
+
 .feature-card i {
     width: 55px;
     height: 55px;
@@ -405,16 +422,19 @@ footer p {
     margin-top: 12px;
     font-size: 44px;
 }
+
 .sub {
     margin-top: 15px;
     color: #666;
 }
+
 .logo-grid {
     margin-top: 55px;
     display: grid;
     grid-template-columns: repeat(5, 1fr);
     gap: 20px;
 }
+
 .logo-box {
 
     border: 1px solid #e5e5e5;
@@ -422,10 +442,12 @@ footer p {
     padding: 30px;
     transition: .3s;
 }
+
 .logo-box:hover {
     transform: translateY(-6px);
     box-shadow: 0 15px 30px rgba(0, 0, 0, .1);
 }
+
 .logo-box img {
     width: 120px;
     height: 45px;
@@ -443,6 +465,7 @@ footer p {
     font-weight: 600;
     transition: .3s;
 }
+
 .sponsor-btn:hover {
     background: #163fd8;
 }
